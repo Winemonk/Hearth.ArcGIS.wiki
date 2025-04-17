@@ -1,12 +1,12 @@
 # RegisterAssemblyAndRefrencedAssembliesTypes 方法
 
 
-注册程序集及其引用程序集中所有 <a href="T_Hearth_ArcGIS_ServiceAttribute.md">ServiceAttribute</a> 特性标记的服务类型， 和实现 <a href="T_Hearth_ArcGIS_IService.md">IService</a> 的服务类型。
+注册程序集及其引用程序集中所有 <a href="T_Hearth_ArcGIS_ServiceAttribute">ServiceAttribute</a> 特性标记的服务类型， 和实现 <a href="T_Hearth_ArcGIS_IService">IService</a> 的服务类型。
 
 
 
 ## Definition
-**命名空间：** <a href="N_Hearth_ArcGIS.md">Hearth.ArcGIS</a>  
+**命名空间：** <a href="N_Hearth_ArcGIS">Hearth.ArcGIS</a>  
 **程序集：** Hearth.ArcGIS (在 Hearth.ArcGIS.dll 中) 版本：1.1.0+1226e772e9a2b3048c2f3c2f269f27f8f1fb249e
 
 **C#**
@@ -33,5 +33,5 @@ public static void RegisterAssemblyAndRefrencedAssembliesTypes(
 
 
 #### 引用
-<a href="T_Hearth_ArcGIS_ContainerExtensions.md">ContainerExtensions 类</a>  
-<a href="N_Hearth_ArcGIS.md">Hearth.ArcGIS 命名空间</a>  
+<a href="T_Hearth_ArcGIS_ContainerExtensions">ContainerExtensions 类</a>  
+<a href="N_Hearth_ArcGIS">Hearth.ArcGIS 命名空间</a>  

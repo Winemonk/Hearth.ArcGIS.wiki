@@ -6,10 +6,10 @@
 ## 方法
 <table>
 <tr>
-<td><a href="M_Hearth_ArcGIS_MapperProvider_AddProfiles.md">AddProfiles(Assembly[])</a></td>
+<td><a href="M_Hearth_ArcGIS_MapperProvider_AddProfiles">AddProfiles(Assembly[])</a></td>
 <td>添加映射配置</td></tr>
 <tr>
-<td><a href="M_Hearth_ArcGIS_MapperProvider_AddProfiles_1.md">AddProfiles(Type[])</a></td>
+<td><a href="M_Hearth_ArcGIS_MapperProvider_AddProfiles_1">AddProfiles(Type[])</a></td>
 <td>添加映射配置</td></tr>
 </table>
 
@@ -17,5 +17,5 @@
 
 
 #### 引用
-<a href="T_Hearth_ArcGIS_MapperProvider.md">MapperProvider 类</a>  
-<a href="N_Hearth_ArcGIS.md">Hearth.ArcGIS 命名空间</a>  
+<a href="T_Hearth_ArcGIS_MapperProvider">MapperProvider 类</a>  
+<a href="N_Hearth_ArcGIS">Hearth.ArcGIS 命名空间</a>  
