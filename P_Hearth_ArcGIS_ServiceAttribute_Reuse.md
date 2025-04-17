@@ -1,0 +1,27 @@
+# Reuse 属性
+
+
+服务重用模式
+
+
+
+## Definition
+**命名空间：** <a href="N_Hearth_ArcGIS.md">Hearth.ArcGIS</a>  
+**程序集：** Hearth.ArcGIS (在 Hearth.ArcGIS.dll 中) 版本：1.1.0+1226e772e9a2b3048c2f3c2f269f27f8f1fb249e
+
+**C#**
+``` C#
+public ReuseEnum Reuse { get; set; }
+```
+
+
+
+#### 属性值
+<a href="T_Hearth_ArcGIS_ReuseEnum.md">ReuseEnum</a>
+
+## 参见
+
+
+#### 引用
+<a href="T_Hearth_ArcGIS_ServiceAttribute.md">ServiceAttribute 类</a>  
+<a href="N_Hearth_ArcGIS.md">Hearth.ArcGIS 命名空间</a>  
